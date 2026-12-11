@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+uploads/
+downloads/
+*.zip
+*_검토보고서.txt
+*_AI심사용.txt
+*_검토완료.pdf
+*_열람본.pdf
